@@ -1,0 +1,42 @@
+1. Màn hình Đăng nhập
+Chức năng:
+- Nhập tài khoản/mật khẩu
+- Gửi yêu cầu đăng nhập
+- Phân quyền sau đăng nhập (chuyển hướng theo vai trò)
+
+2. Dashboard
+Hiển thị:
+- Số học sinh đã đóng tiền / chưa đóng
+- Số đơn đặt sách theo lớp
+- Số lượng sách đã giao / chưa giao
+
+3. Màn hình Quản lý thanh toán
+Mục tiêu: Ghi nhận thông tin và theo dõi học sinh đã nộp 200.000đ
+Thông tin hiển thị:
+- Mã học sinh, Tên học sinh, Ca học, Giáo viên, Trạng thái thanh toán, Ngày nộp
+Tính năng:
+- Cập nhật thủ công (tick "Đã đóng")
+- Tìm kiếm, lọc theo lớp, giáo viên
+- Lọc danh sách học sinh chưa đóng tiền
+- Thêm mới, sửa, xoá học sinh
+
+4. Màn hình Đặt sách
+Mục tiêu: Giáo viên nhập danh sách học sinh cần đặt sách
+Chức năng:
+- Chọn lớp → chọn hàng loạt học sinh → nhập số lượng sách
+- Lưu đơn theo từng giáo viên/lớp
+- Tự động tính tổng sách cần đặt theo lớp
+
+5. Màn hình Giao sách
+Mục tiêu: Đánh dấu học sinh đã nhận sách
+Chức năng:
+- Hiển thị danh sách đã đặt
+- Chọn từng/ hàng loạt học sinh → đánh dấu đã giao / chưa giao
+- Ghi chú ngày giao, người giao
+
+6. Màn hình Quản lý người dùng
+Dữ liệu chính: Email, vai trò (admin/giáo viên), trạng thái
+Chức năng:
+- Tạo/sửa tài khoản
+- Phân quyền (Admin, Giáo viên)
+- Reset mật khẩu
